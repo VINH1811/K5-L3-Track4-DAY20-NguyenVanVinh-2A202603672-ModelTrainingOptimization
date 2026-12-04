@@ -53,6 +53,7 @@ def main():
     ap.add_argument("--threshold", type=float, help="confidence threshold already chosen on val")
     ap.add_argument("--reuse", action="store_true", help="reuse saved results only when the evaluation inputs match")
     ap.add_argument("--preview", action="store_true", help="write prediction and label images from val")
+    ap.add_argument("--workers", type=int, default=8, help="dataloader workers (0 when /dev/shm is small)")
     a = ap.parse_args()
     if a.preview and a.split != "val":
         ap.error("--preview chỉ dùng cho val.")
@@ -134,7 +135,7 @@ def main():
 
     # Keep the prediction floor low for AP. Read P/R from the curve at the fixed point.
     metrics = model.val(data=str(data), split=a.split, imgsz=imgsz, device=device,
-                        conf=0.001, plots=a.preview, verbose=False,
+                        conf=0.001, plots=a.preview, verbose=False, workers=a.workers,
                         project=str(RUNS / "_val"), name=f"{out_dir.name}_{a.split}", exist_ok=True)
     res.update(metrics_dict(metrics, threshold))
     if a.split == "test":

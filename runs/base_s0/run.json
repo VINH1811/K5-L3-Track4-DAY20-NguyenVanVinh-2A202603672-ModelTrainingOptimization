@@ -1,0 +1,33 @@
+{
+ "name": "base_s0",
+ "model": "yolo26n.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "seed": 0,
+  "data": "data/ppe/data.yaml",
+  "epochs": 30,
+  "imgsz": 640,
+  "batch": 16,
+  "optimizer": "AdamW",
+  "lr0": 0.002,
+  "workers": 0,
+  "device": "0",
+  "plots": true
+ },
+ "data_sha256": "85a150cc47273bf329e7bbb996840bc014a2c95e8e1f7d5e14fd8e8398582448",
+ "data_splits_sha256": {
+  "train": "de0675e22049d07741b25cb4792e8516807506c801d629fb23736f75c55df399",
+  "val": "37d18f142bfb42d4a307792ecab099d01c998c935591960c1c6d06b2a37569cc"
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.15.0+cu132",
+  "ultralytics": "8.4.226",
+  "device": "NVIDIA A30",
+  "platform": "Linux-6.12.116+deb13-amd64-x86_64-with-glibc2.41",
+  "git": "e077e8a-dirty"
+ },
+ "minutes": 10.79
+}

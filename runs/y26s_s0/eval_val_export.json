@@ -1,0 +1,48 @@
+{
+ "run": "y26s_s0",
+ "split": "val",
+ "imgsz": 640,
+ "batch": 1,
+ "results": [
+  {
+   "variant": "pytorch_fp32_gpu",
+   "map50_95": 0.5765,
+   "map50": 0.8037,
+   "precision": 0.8765,
+   "recall": 0.7438,
+   "ms_per_img_inference": 12.07,
+   "ms_per_img_total": 21.82,
+   "size_mb": 19.4
+  },
+  {
+   "variant": "pytorch_fp32_cpu",
+   "map50_95": 0.5765,
+   "map50": 0.8038,
+   "precision": 0.8765,
+   "recall": 0.7438,
+   "ms_per_img_inference": 96.91,
+   "ms_per_img_total": 99.09,
+   "size_mb": 19.4
+  },
+  {
+   "variant": "onnx_fp32_cpu",
+   "map50_95": 0.5778,
+   "map50": 0.8029,
+   "precision": 0.866,
+   "recall": 0.7467,
+   "ms_per_img_inference": 107.13,
+   "ms_per_img_total": 111.38,
+   "size_mb": 36.4
+  },
+  {
+   "variant": "openvino_int8_cpu",
+   "map50_95": 0.5702,
+   "map50": 0.7991,
+   "precision": 0.8882,
+   "recall": 0.7377,
+   "ms_per_img_inference": 27.06,
+   "ms_per_img_total": 29.72,
+   "size_mb": 10.0
+  }
+ ]
+}

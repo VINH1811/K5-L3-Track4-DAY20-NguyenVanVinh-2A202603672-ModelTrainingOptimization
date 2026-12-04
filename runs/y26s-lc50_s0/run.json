@@ -1,0 +1,33 @@
+{
+ "name": "y26s-lc50_s0",
+ "model": "yolo26s.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "data": "data/ppe/lc50.yaml",
+  "epochs": 30,
+  "imgsz": 640,
+  "batch": 16,
+  "optimizer": "AdamW",
+  "lr0": 0.002,
+  "workers": 0,
+  "seed": 0,
+  "device": "0",
+  "plots": true
+ },
+ "data_sha256": "616d2381788bd3b0ff5c7d44d3593e9d43285c7c9846eaeac915b4d74139305f",
+ "data_splits_sha256": {
+  "train": "ef11e402af1c9adc56d845eb067ba1741514baa572d2f4d3215f6be8d02b8a5a",
+  "val": "2fb2b7f6f52bb1c18d588569213f3714d5a412abafc1fa4305386dcdbc581562"
+ },
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.15.0+cu132",
+  "ultralytics": "8.4.226",
+  "device": "NVIDIA A30",
+  "platform": "Linux-6.12.116+deb13-amd64-x86_64-with-glibc2.41",
+  "git": "e077e8a-dirty"
+ },
+ "minutes": 9.21
+}

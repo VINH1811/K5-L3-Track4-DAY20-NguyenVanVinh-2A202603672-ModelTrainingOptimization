@@ -1,0 +1,28 @@
+{
+ "run": "y26s_s0",
+ "weights": "runs/y26s_s0/weights/best.pt",
+ "split": "test",
+ "imgsz": 640,
+ "env": {
+  "python": "3.13.5",
+  "torch": "2.15.0+cu132",
+  "ultralytics": "8.4.226",
+  "device": "NVIDIA A30",
+  "platform": "Linux-6.12.116+deb13-amd64-x86_64-with-glibc2.41",
+  "git": "e077e8a-dirty"
+ },
+ "inputs": {
+  "weights_sha256": "ac7676d443792dbf894c1cefcbe4037cee3f7b26cfdf54ba1b9a2879b5b53d23",
+  "data_split_sha256": "2bf5323c47e656a5e19548241df9c92d17e2e23b2985287088ad952180f3db51",
+  "threshold": 0.1502,
+  "imgsz_override": null,
+  "device": "0",
+  "preview": false
+ },
+ "threshold": 0.1502,
+ "map50_95": 0.5711678832748225,
+ "map50": 0.7989819955017777,
+ "precision": 0.7241595549917325,
+ "recall": 0.7940410316025217,
+ "n_classes_seen": 12
+}
